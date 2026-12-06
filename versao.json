@@ -1,6 +1,7 @@
 {
-  "versao": "2.4.9",
-  "notas": "GPS estilo Waze (opcional), modo tablet, mudar a rota tocando na estrada, girar o mapa com dois dedos e atualizacao automatica.",
-  "url": "https://github.com/mateusfelipe0899-code/painel-ets2-atualizacoes/releases/download/v2.4.9/Instalar-Painel-ETS2.exe",
-  "sha256": "953e877de82feabbeed1cc144907f2698aae3d6320f22a4aedaaf43c03d9f49b"
+  "versao": "2.5.0",
+  "notas": "Novo visual Cobre MBM, app Android proprio, checklist de partida, parada inteligente, alertas de radar/pedagio/fronteira, ganhos, carreira com estrelas e conquistas, modo live completo e idiomas (PT/EN/ES).",
+  "url": "https://github.com/mateusfelipe0899-code/painel-ets2-atualizacoes/releases/download/v2.5.0/Instalar-Painel-ETS2.exe",
+  "sha256": "ad357fd209db0f6c2259fe7afdef5bec173d85b0f00fa7791637bfd20f681234",
+  "app": {"codigo": 1, "versao": "1.0.0", "url": "https://github.com/mateusfelipe0899-code/painel-ets2-atualizacoes/releases/download/app/Painel-ETS2-app.apk", "notas": "App Android do Painel ETS2"}
 }
