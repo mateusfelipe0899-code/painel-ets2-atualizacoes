@@ -20,11 +20,311 @@
     "Teste grátis 3 dias"
    ],
    "fotos": [
-    "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel-1.jpg",
-    "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel-2.jpg",
-    "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel-3.jpg"
+    "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel/02_painel_deitado.jpg"
    ],
-   "versao": "2.5.0"
+   "versao": "2.5.0",
+   "secoes": [
+    {
+     "olho": "O QUE É",
+     "titulo": "Um painel completo do caminhão, na tela do seu celular",
+     "itens": [
+      [
+       "ETS2 e ATS",
+       "Funciona nos dois jogos, com o mapa original completo e também em mapas de mod."
+      ],
+      [
+       "Celular e tablet",
+       "App Android próprio ou navegador. Em pé, deitado ou no tablet, ajusta sozinho."
+      ],
+      [
+       "3 idiomas",
+       "Português, inglês e espanhol, inclusive a voz do GPS."
+      ]
+     ]
+    },
+    {
+     "olho": "PAINEL",
+     "titulo": "Tudo do caminhão, num olhar",
+     "itens": [
+      [
+       "Velocidade, marcha e RPM",
+       "A marcha aparece igual ao jogo (C1, 1L, 1H, R…), com piloto automático e limite da via."
+      ],
+      [
+       "Combustível e consumo",
+       "Média, autonomia, AdBlue, ar do freio, água, óleo e temperatura do freio."
+      ],
+      [
+       "Luzes e alertas",
+       "Setas, faróis, freio de mão e avisos de freio quente e excesso de velocidade."
+      ],
+      [
+       "Do seu jeito",
+       "Dois estilos de relógio, 6 cores, modo claro e papel de parede com a sua foto."
+      ]
+     ],
+     "fotos": [
+      "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel/01_painel.jpg"
+     ]
+    },
+    {
+     "olho": "MAPA E GPS",
+     "titulo": "GPS curva a curva, com o mapa do jogo",
+     "itens": [
+      [
+       "Rota pelas estradas",
+       "Até a entrega, com a próxima manobra, a distância e a chegada."
+      ],
+      [
+       "Clássico ou estilo Waze",
+       "Mapa claro de dia e escuro de noite, seguindo a hora do jogo. Voz no celular ou no PC."
+      ],
+      [
+       "Passar por aqui",
+       "Toque numa estrada e a rota muda para passar por ela. Gire o mapa com dois dedos."
+      ]
+     ],
+     "fotos": [
+      "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel/03_gps.jpg",
+      "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel/04_waze.jpg"
+     ]
+    },
+    {
+     "olho": "VIAGEM SEM SURPRESA",
+     "titulo": "Ele avisa antes de você precisar",
+     "itens": [
+      [
+       "Checklist de partida",
+       "Ao pegar o frete: carreta, diesel, sono, desgaste, prazo, faróis e freio de mão."
+      ],
+      [
+       "Parada inteligente",
+       "Se o diesel ou as horas de direção não chegam ao destino, mostra no mapa onde parar."
+      ],
+      [
+       "Alertas na rota",
+       "Radar com o limite, pedágio e fronteira que vêm pela frente, com a distância."
+      ]
+     ],
+     "fotos": [
+      "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel/14_checklist.jpg",
+      "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel/03_gps.jpg"
+     ]
+    },
+    {
+     "olho": "CÂMERA DE RÉ 3D",
+     "titulo": "Engatou a ré, a câmera aparece",
+     "itens": [
+      [
+       "Linhas guia de verdade",
+       "Verde, amarelo e vermelho, como câmera de carro, curvando com o volante e a carreta."
+      ],
+      [
+       "Mostra a doca",
+       "Marca a doca de destino e a distância. As linhas somem conforme você chega: no vermelho, pare."
+      ],
+      [
+       "Câmera ou vista de cima",
+       "Medidas reais do caminhão, da carreta e até de ônibus, com aviso de carreta dobrando."
+      ]
+     ],
+     "fotos": [
+      "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel/05_re3d_reta.jpg"
+     ]
+    },
+    {
+     "olho": "CARGA E FRETE",
+     "titulo": "Cada frete, do começo ao fim",
+     "itens": [
+      [
+       "Frete atual",
+       "Carga, peso, origem, destino, pagamento, prazo e danos do caminhão e da carreta."
+      ],
+      [
+       "Resumo com nota",
+       "Ao entregar: de 1 a 5 estrelas, com prazo, dano, multas, diesel, média e lucro por km."
+      ],
+      [
+       "Extrato completo",
+       "Entradas e saídas: fretes, multas, pedágios, balsa e diesel."
+      ]
+     ],
+     "fotos": [
+      "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel/06_frete.jpg",
+      "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel/13_resumo.jpg"
+     ]
+    },
+    {
+     "olho": "RELATÓRIO DE GANHOS",
+     "titulo": "Saiba quanto você lucra de verdade",
+     "itens": [
+      [
+       "7 dias, 30 dias ou tudo",
+       "Lucro, fretes, gastos, lucro por km e por hora dirigindo, com gráfico por dia."
+      ],
+      [
+       "Para onde foi o dinheiro",
+       "Diesel, multas, pedágios, balsa e trem, com a parte de cada um."
+      ],
+      [
+       "Melhores cargas e rotas",
+       "Ranking das cargas que mais pagam por km e das rotas que mais renderam."
+      ]
+     ],
+     "fotos": [
+      "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel/07_ganhos.jpg"
+     ]
+    },
+    {
+     "olho": "CARREIRA E CONQUISTAS",
+     "titulo": "Nível de motorista de até 6 estrelas",
+     "itens": [
+      [
+       "Nível do motorista",
+       "Experiência, segurança, disciplina, pontualidade e receita viram estrelas. A 6ª é só para a Elite."
+      ],
+      [
+       "15 conquistas, 5 níveis cada",
+       "Bronze, Prata, Ouro, Platina e Diamante, mais 6 Lendárias bem difíceis."
+      ],
+      [
+       "Recordes e países",
+       "Maior pagamento, frete mais longo, cidades e países visitados, com bandeira."
+      ]
+     ],
+     "fotos": [
+      "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel/08_carreira.jpg",
+      "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel/09_conquistas.jpg"
+     ]
+    },
+    {
+     "olho": "COMANDOS E SOM",
+     "titulo": "Controle o caminhão pelo celular",
+     "itens": [
+      [
+       "Mais de 30 botões",
+       "Luzes, setas, giroflex, limpador, freios, retarder, piloto, diferencial, eixo, buzina e câmeras."
+      ],
+      [
+       "Direto no jogo",
+       "Vidros, suspensão (com Nivelar) e rádio funcionam sem configurar teclas."
+      ],
+      [
+       "Som da cabine",
+       "Com o Rádio by Mateus: modos de som, equalizador e som 3D, tudo no celular."
+      ]
+     ],
+     "fotos": [
+      "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel/10_comandos.jpg",
+      "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel/11_som.jpg"
+     ]
+    },
+    {
+     "olho": "INTEGRAÇÃO",
+     "titulo": "Conversa com os outros mods da Mods by Mateus",
+     "itens": [
+      [
+       "Rádio by Mateus",
+       "Som de cabine controlado pelo celular: modos Paredão, Premium, Quente e Original, equalizador, volume automático e som 3D."
+      ],
+      [
+       "Mod de física",
+       "O painel detecta a versão (Suave, Normal ou Firme) e ajusta o aviso de freio quente a ela."
+      ],
+      [
+       "Mapas de mod",
+       "Elite da Rodagem, Eldorado, EAA e outros: o painel funciona, desenha o trajeto que você faz e vai descobrindo as cidades aos poucos. O desenho completo do mapa ainda não aparece. Novidades em breve."
+      ]
+     ]
+    },
+    {
+     "olho": "MODO LIVE",
+     "titulo": "Seu painel na transmissão",
+     "itens": [
+      [
+       "Transparente sobre o jogo",
+       "No TikTok LIVE Studio ou no OBS, é só colar o link. Sem programas extras."
+      ],
+      [
+       "Três estilos",
+       "Cartão, barra ou Completo: mini mapa, próxima manobra e frete com barra de progresso."
+      ],
+      [
+       "Nesta live",
+       "Fretes, lucro e km feitos durante a transmissão, para a galera acompanhar."
+      ]
+     ],
+     "fotos": [
+      "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel/17_live.jpg"
+     ]
+    },
+    {
+     "olho": "NOVO · APP PRÓPRIO",
+     "titulo": "Agora com app Android instalável",
+     "itens": [
+      [
+       "Acha o PC sozinho",
+       "Procura o PC no Wi-Fi e conecta. Mudou o IP? Ele acha de novo, sem QR code."
+      ],
+      [
+       "Tela cheia de verdade",
+       "Sem barra do navegador, tela sempre ligada e voz do GPS no próprio celular."
+      ],
+      [
+       "Ícone na tela inicial",
+       "Abre com um toque, como qualquer app. No iPhone, funciona pelo atalho do Safari."
+      ]
+     ],
+     "fotos": [
+      "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel/18_app.jpg"
+     ]
+    },
+    {
+     "olho": "SEMPRE ATUALIZADO",
+     "titulo": "Atualizações automáticas",
+     "itens": [
+      [
+       "Aviso dentro do painel",
+       "Saiu versão nova? Aparece em Ajustes. Toque em baixar, feche o jogo e pronto."
+      ],
+      [
+       "Seguro",
+       "O painel confere o arquivo antes de instalar. Sua chave e seus mapas continuam."
+      ],
+      [
+       "Celular, tablet e idiomas",
+       "Ajusta sozinho ao tablet e fala português, inglês e espanhol."
+      ]
+     ],
+     "fotos": [
+      "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel/15_tablet.jpg"
+     ]
+    },
+    {
+     "olho": "COMO COMEÇAR",
+     "titulo": "Teste grátis por 3 dias",
+     "itens": [
+      [
+       "Baixe",
+       "O pacote já vem com o mapa do jogo pronto."
+      ],
+      [
+       "Instale",
+       "O instalador acha o jogo e libera o firewall sozinho."
+      ],
+      [
+       "Conecte",
+       "Abra o app no celular, ou leia o QR code do PC."
+      ],
+      [
+       "Ative",
+       "Gostou? Uma chave por PC, sem mensalidade."
+      ]
+     ],
+     "passos": true
+    }
+   ],
+   "pdf": "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel/portfolio-painel-ets2.pdf"
   },
   {
    "id": "celular",
@@ -167,18 +467,24 @@
    "icone": "pacote",
    "grade": false,
    "frase": "Rádio + Painel + Física + Clima numa chave só.",
-   "texto": "Os quatro mods com uma chave só, presa ao seu PC.",
+   "texto": "Os quatro mods principais com uma chave só: som de cabine de verdade, o painel no celular, a física realista e o clima. Uma chave, feita para o seu PC, libera tudo de uma vez.",
    "itens": [
-    "Rádio by Mateus",
-    "Painel ETS2",
-    "Física Realista",
-    "Clima & Gráficos"
+    "Uma chave só libera os quatro mods",
+    "Ativa tudo de uma vez pelo ATIVAR Mods by Mateus",
+    "Você recebe a chave pelo WhatsApp"
    ],
    "chips": [
-    "Uma chave só"
+    "ETS2",
+    "Rádio e Painel também no ATS"
    ],
    "fotos": [
     "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/pacote.jpg"
+   ],
+   "inclui": [
+    "radio",
+    "painel",
+    "fisica",
+    "clima"
    ]
   }
  ],
