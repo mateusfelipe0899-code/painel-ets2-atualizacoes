@@ -3,5 +3,5 @@
   "notas": "Novo visual Cobre MBM, app Android proprio, checklist de partida, parada inteligente, alertas de radar/pedagio/fronteira, ganhos, carreira com estrelas e conquistas, modo live completo e idiomas (PT/EN/ES).",
   "url": "https://github.com/mateusfelipe0899-code/painel-ets2-atualizacoes/releases/download/v2.5.0/Instalar-Painel-ETS2.exe",
   "sha256": "ad357fd209db0f6c2259fe7afdef5bec173d85b0f00fa7791637bfd20f681234",
-  "app": {"codigo": 1, "versao": "1.0.0", "url": "https://github.com/mateusfelipe0899-code/painel-ets2-atualizacoes/releases/download/app/Painel-ETS2-app.apk", "notas": "App Android do Painel ETS2"}
+  "app": {"codigo": 3, "versao": "1.0.2", "url": "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/app/Painel-ETS2-app.apk", "notas": "Tela de início com \"Conectado ao PC\" e o botão Entrar no painel, e a vitrine Mods by Mateus com o portfólio de cada mod."}
 }
