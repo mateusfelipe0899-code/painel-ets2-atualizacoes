@@ -1,0 +1,186 @@
+{
+ "versao": 1,
+ "whatsapp": "5531996740263",
+ "destaque": "pacote",
+ "mods": [
+  {
+   "id": "painel",
+   "nome": "Painel ETS2",
+   "status": "ativo",
+   "icone": "painel",
+   "frase": "Seu celular vira o painel do caminhão.",
+   "texto": "Velocidade, GPS com o mapa do jogo, frete, ganhos e botões de comando, no celular ou no tablet.",
+   "itens": [
+    "GPS com avisos de radar, pedágio e fronteira",
+    "Frete, ganhos e carreira com estrelas",
+    "App Android próprio e atualização automática"
+   ],
+   "chips": [
+    "ETS2 + ATS",
+    "Teste grátis 3 dias"
+   ],
+   "fotos": [
+    "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel-1.jpg",
+    "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel-2.jpg",
+    "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/painel-3.jpg"
+   ],
+   "versao": "2.5.0"
+  },
+  {
+   "id": "celular",
+   "nome": "Celular no jogo",
+   "status": "ativo",
+   "icone": "celular",
+   "frase": "Um celular dentro do ETS2.",
+   "texto": "Abre no F11 com o jogo em tela cheia: app de frete, tacógrafo, Spotify com a sua conta e controle de clima, horário e trânsito.",
+   "itens": [
+    "Abre no F11, com o jogo em tela cheia",
+    "Frete, tacógrafo e aviso de descanso",
+    "Spotify tocando na rádio do jogo"
+   ],
+   "chips": [
+    "ETS2 + ATS"
+   ],
+   "fotos": [],
+   "versao": "4.2.1"
+  },
+  {
+   "id": "radio",
+   "nome": "Rádio by Mateus",
+   "status": "ativo",
+   "icone": "radio",
+   "frase": "Som de cabine de verdade.",
+   "texto": "Grave forte que não estoura, música abafada com a janela fechada e o som escapando quando você abre o vidro.",
+   "itens": [
+    "4 modos: Paredão, Premium, Quente e Original",
+    "Ajuste por marca de caminhão",
+    "Todas as rádios no mesmo volume"
+   ],
+   "chips": [
+    "ETS2 + ATS",
+    "Teste grátis 3 dias"
+   ],
+   "fotos": [],
+   "versao": "1.1"
+  },
+  {
+   "id": "fisica",
+   "nome": "Física Realista",
+   "status": "ativo",
+   "icone": "fisica",
+   "frase": "O caminhão sente o peso da carga.",
+   "texto": "Quanto mais pesado, mais o reboque balança, a cabine mergulha na freada e o freio esquenta na descida.",
+   "itens": [
+    "Cabine solta nos 4 pontos",
+    "Reboque inclina na quinta roda",
+    "Retarder e freio motor mais fortes"
+   ],
+   "chips": [
+    "ETS2",
+    "Funciona no Convoy"
+   ],
+   "fotos": [],
+   "versao": "2.4"
+  },
+  {
+   "id": "clima",
+   "nome": "Clima & Gráficos",
+   "status": "teste",
+   "icone": "clima",
+   "frase": "Sol, garoa, chuva e tempestade.",
+   "texto": "O visual muda sozinho com o tempo, com gotas no para-brisa e poças na estrada. Ainda está no começo: quem testa ajuda a melhorar.",
+   "itens": [
+    "Clima mudando sozinho",
+    "Gotas no para-brisa",
+    "Estrada com buracos e poças"
+   ],
+   "chips": [
+    "ETS2",
+    "Em teste"
+   ],
+   "fotos": []
+  },
+  {
+   "id": "ris",
+   "nome": "RIS",
+   "status": "teste",
+   "icone": "ris",
+   "frase": "Marcadores viram coisas reais.",
+   "texto": "Troca os marcadores do jogo por faixas, setas e cones de verdade no chão, em todos os pontos de interação. Começando pela oficina.",
+   "itens": [
+    "Faixa de parada pintada no chão",
+    "Setas e cones de verdade",
+    "Começa pela oficina"
+   ],
+   "chips": [
+    "ETS2",
+    "Em teste"
+   ],
+   "fotos": []
+  },
+  {
+   "id": "drax",
+   "nome": "DRAx Studio",
+   "status": "lives",
+   "icone": "drax",
+   "frase": "Cortes da sua live.",
+   "texto": "Escolhe os melhores momentos da sua live e faz os cortes para você postar.",
+   "itens": [
+    "Acha os melhores momentos",
+    "Faz os cortes sozinho"
+   ],
+   "chips": [
+    "Para quem faz live"
+   ],
+   "fotos": []
+  },
+  {
+   "id": "camera",
+   "nome": "Câmera de ré",
+   "status": "breve",
+   "icone": "camera",
+   "frase": "Tela no painel do caminhão.",
+   "texto": "Uma tela no painel da cabine mostrando a câmera de ré do próprio jogo.",
+   "itens": [],
+   "chips": [
+    "Em breve"
+   ],
+   "fotos": []
+  },
+  {
+   "id": "sarzedo",
+   "nome": "Sarzedo Map",
+   "status": "breve",
+   "icone": "mapa",
+   "frase": "Uma cidade de verdade no jogo.",
+   "texto": "Sarzedo (MG) em escala real, rua por rua.",
+   "itens": [],
+   "chips": [
+    "Em breve"
+   ],
+   "fotos": []
+  },
+  {
+   "id": "pacote",
+   "nome": "Pacote Completo",
+   "status": "ativo",
+   "icone": "pacote",
+   "grade": false,
+   "frase": "Rádio + Painel + Física + Clima numa chave só.",
+   "texto": "Os quatro mods com uma chave só, presa ao seu PC.",
+   "itens": [
+    "Rádio by Mateus",
+    "Painel ETS2",
+    "Física Realista",
+    "Clima & Gráficos"
+   ],
+   "chips": [
+    "Uma chave só"
+   ],
+   "fotos": [
+    "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/vitrine/pacote.jpg"
+   ]
+  }
+ ],
+ "atualizado": "2026-12-06"
+}
