@@ -1,0 +1,31 @@
+{
+ "mapas": [
+  {
+   "nome": "EAA",
+   "pacote": "eaa_map",
+   "versao": "1",
+   "partes": [
+    {
+     "url": "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/mapas/EAA/1/mapa-EAA-1.zip",
+     "sha256": "052effc1f1201708d0e78721b3821918b081fb112f06765dfa06e468b6c294e3",
+     "bytes": 63722463
+    },
+    {
+     "url": "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/mapas/EAA/1/mapa-EAA-2.zip",
+     "sha256": "762ffa5ede0908d1499704ce9fd6bec1c68e3456ce5378ebf8710d67b5f95b5e",
+     "bytes": 27675765
+    },
+    {
+     "url": "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/mapas/EAA/1/mapa-EAA-3.zip",
+     "sha256": "9a2b03feea4f00e4c4af277362bb6e5cdce58cc04ef5142ec806707c1c19ef63",
+     "bytes": 66684762
+    },
+    {
+     "url": "https://raw.githubusercontent.com/mateusfelipe0899-code/painel-ets2-atualizacoes/main/mapas/EAA/1/mapa-EAA-4.zip",
+     "sha256": "106b113ee45d4ba744d93f563dfc2f0d7e985f5cdc3039ba7154e0df2d06ca18",
+     "bytes": 19495100
+    }
+   ]
+  }
+ ]
+}
