@@ -10,6 +10,11 @@ Cada versão nova entra no topo desta lista.
 - Para escolher no Padrão: toque no botão Painel quando já estiver no Painel, ou vá em Ajustes > Estilo do painel. Cada modelo aparece com miniatura e nome.
 - Cada modelo ocupa a tela inteira do Painel no celular e no tablet, deitado e em pé, sem cortar nada.
 - O aviso de atualização agora mostra o resumo do que vem na versão, antes de baixar: abre sozinho quando sai versão nova, com a lista e os botões Baixar agora e Depois. A mesma lista fica no cartão Atualização em Ajustes.
+- GPS novo: a rota e o caminho por onde você já passou pintam a própria estrada do mapa, sem linha por cima; cruzamentos emendados; estradas escondidas que você abre rodando ficam salvas; COLETA e ENTREGA presas no pátio; em mapas de mod, o painel aprende as docas de cada empresa e mostra a doca da entrega.
+- Visual Evolução com os encaixes do Padrão: botões, ícones e textos maiores e bem encaixados em todas as abas, no celular e no tablet, deitado e em pé.
+- Barra de abas do Evolução com os nomes, a letra e os ícones do Padrão (Painel, Mapa, Carga, Comandos e Ajustes). Cada aba fica sempre no mesmo lugar e, em pé, a barra ocupa a largura toda.
+- Deitado, a linha laranja do rodapé contorna a aba escolhida sem passar por cima de nenhum ícone ou nome. Em pé, o letreiro do topo sai para sobrar mais espaço.
+- Modelo Scania Digital com o centro novo: velocidade maior com o km/h embaixo, vermelha quando passa do limite; placa de limite redonda; marcha maior; e a carreta numa linha só dela, com carga e freio embaixo.
 
 Instalador: [instalador/2.5.14/Instalar-Painel-ETS2.exe](instalador/2.5.14/Instalar-Painel-ETS2.exe)
 
