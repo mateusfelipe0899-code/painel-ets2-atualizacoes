@@ -3,6 +3,15 @@
 Histórico do que foi adicionado ou corrigido em cada versão do Painel ETS2, da mais nova para a mais antiga.
 Cada versão nova entra no topo desta lista.
 
+## 2.5.14 — 29/12/2026
+
+- Os 40 modelos de painel agora também no tema Padrão: Redondo, Arco lateral e as opções 1 a 38, no estilo dos painéis dos caminhões (DAF, Iveco, MAN, Mercedes, Renault, Scania, Volvo e Volkswagen).
+- No tema Padrão cada modelo tem o mesmo desenho do Evolução, com o acabamento do Padrão: quadros azul-grafite e sem brilho.
+- Para escolher no Padrão: toque no botão Painel quando já estiver no Painel, ou vá em Ajustes > Estilo do painel. Cada modelo aparece com miniatura e nome.
+- Cada modelo ocupa a tela inteira do Painel no celular e no tablet, deitado e em pé, sem cortar nada.
+
+Instalador: [instalador/2.5.14/Instalar-Painel-ETS2.exe](instalador/2.5.14/Instalar-Painel-ETS2.exe)
+
 ## 2.5.13 — 29/12/2026
 
 - 40 modelos de painel para escolher: Redondo, Arco lateral e 38 modelos inspirados em painéis de caminhões, cada um com miniatura e nome.
