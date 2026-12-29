@@ -9,6 +9,7 @@ Cada versão nova entra no topo desta lista.
 - No tema Padrão cada modelo tem o mesmo desenho do Evolução, com o acabamento do Padrão: quadros azul-grafite e sem brilho.
 - Para escolher no Padrão: toque no botão Painel quando já estiver no Painel, ou vá em Ajustes > Estilo do painel. Cada modelo aparece com miniatura e nome.
 - Cada modelo ocupa a tela inteira do Painel no celular e no tablet, deitado e em pé, sem cortar nada.
+- O aviso de atualização agora mostra o resumo do que vem na versão, antes de baixar: abre sozinho quando sai versão nova, com a lista e os botões Baixar agora e Depois. A mesma lista fica no cartão Atualização em Ajustes.
 
 Instalador: [instalador/2.5.14/Instalar-Painel-ETS2.exe](instalador/2.5.14/Instalar-Painel-ETS2.exe)
 
