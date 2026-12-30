@@ -3,6 +3,15 @@
 Histórico do que foi adicionado ou corrigido em cada versão do Painel ETS2, da mais nova para a mais antiga.
 Cada versão nova entra no topo desta lista.
 
+## 2.5.15 — 30/12/2026
+
+- O painel confere a licença pela internet: ao abrir o jogo e a cada 5 minutos, avisa ao Mods by Mateus o código deste PC, se a chave está ativa ou em teste e a versão do painel. Não manda nome, arquivos nem nada do PC além disso.
+- Quando uma chave de outro PC é digitada no painel, isso fica registrado para o vendedor.
+- Sem internet, o painel funciona normalmente, sem nenhum aviso.
+- O visual e as funções continuam iguais à 2.5.14.
+
+Instalador: [instalador/2.5.15/Instalar-Painel-ETS2.exe](instalador/2.5.15/Instalar-Painel-ETS2.exe)
+
 ## 2.5.14 — 29/12/2026
 
 - Os 40 modelos de painel agora também no tema Padrão: Redondo, Arco lateral e as opções 1 a 38, no estilo dos painéis dos caminhões (DAF, Iveco, MAN, Mercedes, Renault, Scania, Volvo e Volkswagen).
