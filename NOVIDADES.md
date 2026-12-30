@@ -8,6 +8,7 @@ Cada versão nova entra no topo desta lista.
 - O painel confere a licença pela internet: ao abrir o jogo e a cada 5 minutos, avisa ao Mods by Mateus o código deste PC, se a chave está ativa ou em teste e a versão do painel. Não manda nome, arquivos nem nada do PC além disso.
 - Quando uma chave de outro PC é digitada no painel, isso fica registrado para o vendedor.
 - Sem internet, o painel funciona normalmente, sem nenhum aviso.
+- Bloqueio de chave: se o vendedor bloquear a chave deste PC (por exemplo, numa troca de PC), o painel para de funcionar neste PC na próxima vez que conectar na internet, e continua parado mesmo sem internet. Se o vendedor desbloquear, ele volta na próxima conexão.
 - O visual e as funções continuam iguais à 2.5.14.
 
 Instalador: [instalador/2.5.15/Instalar-Painel-ETS2.exe](instalador/2.5.15/Instalar-Painel-ETS2.exe)
